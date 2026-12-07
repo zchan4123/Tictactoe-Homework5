@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Tic-Tac-Toe BFS &amp; DFS</title>
+  </head>
+  <body>
+    <h1>Tic-Tac-Toe</h1>
+
+    <p class="status">Press Start to play</p>
+
+    <table class="board">
+      <tr>
+        <td class="00"></td>
+        <td class="01"></td>
+        <td class="02"></td>
+      </tr>
+      <tr>
+        <td class="10"></td>
+        <td class="11"></td>
+        <td class="12"></td>
+      </tr>
+      <tr>
+        <td class="20"></td>
+        <td class="21"></td>
+        <td class="22"></td>
+      </tr>
+    </table>
+
+    <div class="controls">
+      <button class="strbtn">Start</button>
+      <button class="restartbtn">Restart</button>
+      <button class="undobtn">Undo</button>
+    </div>
+
+    <div class="controls">
+      <button class="bfsbtn">Run BFS</button>
+      <button class="dfsbtn">Run DFS</button>
+    </div>
+    <p class="searchresult"></p>
+
+    <div class="scoreboard">
+      <span>X wins: <b class="xscore">0</b></span>
+      <span>O wins: <b class="oscore">0</b></span>
+      <span>Draws: <b class="drawscore">0</b></span>
+    </div>
+    <div class="controls">
+      <button class="resetscoresbtn">Reset Scores</button>
+    </div>
+
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
